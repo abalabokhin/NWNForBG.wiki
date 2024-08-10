@@ -1,4 +1,4 @@
-1. I have great ideas of how to improve the mod (adding new dialogs, quests, rumors, areas, etc), can it be added to the mod.
+1. I have great ideas of how to improve the mod (adding new dialogs, quests, rumors, areas, etc), can it be added to the mod?
 
 The mod not in an active stage of development, I am mainly fixing bugs in it these days. So, if you feel yourself motivated and skilled enough to create the changes for the mod by yourself and send me a pull request with these changes, I will be happy to review it and add to the mod if they are appropriate. But I don't have time now to add new things to this mod by myself.
 
