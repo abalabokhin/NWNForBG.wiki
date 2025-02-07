@@ -1,10 +1,10 @@
 1. I have great ideas of how to improve the mod (adding new dialogs, quests, rumors, areas, etc), can it be added to the mod?
 
-The mod not in an active stage of development, I am mainly fixing bugs in it these days. So, if you feel yourself motivated and skilled enough to create the changes for the mod by yourself and send me a pull request with these changes, I will be happy to review it and add to the mod if they are appropriate. But I don't have time now to add new things to this mod by myself.
+The mod is not in an active stage of development, I am mainly fixing bugs in it these days. So, if you feel yourself motivated and skilled enough to create the changes for the mod by yourself and send me a pull request with these changes, I will be happy to review them and add to the mod if they are appropriate. But I don't have time now to add new things to this mod by myself.
 
 2. Can the option to leave NWN in the middle of the plot and return to it later or after everything is finished be implemented?
 
-The whole idea of NWN plot is that the city has big troubles and they should be solved as soon as possible. If a player leaves Neverwinter city, it is probably doomed. Thus, I don't think leaving it in the middle of the plot is a good idea. I like the idea to return to NWN areas after everything is done, but it is a lot of development (many dialogs should be added to many characters to reflect that the city was saved by a player), so I am not ready to do it be myself (see 1.)
+The whole idea of NWN plot is that the city has big troubles and they should be solved as soon as possible. If a player leaves Neverwinter city, it is probably doomed. Thus, I don't think leaving it in the middle of the plot is a good idea. I like the idea of returning to NWN areas after everything is done, but it is a lot of development (many dialogs should be added to many characters to reflect that the city was saved by a player), so I am not ready to do it by myself (see 1.)
 
 3. Some quests/areas (especially in chapter 1) are not available for me, I want to finish all the quests.
 
